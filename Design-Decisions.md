@@ -11,3 +11,7 @@ These are the design decisions that were made so far but may change in the futur
 * Use EFS as a shared provisioning store
 
   > Unfortunately this occurs as a ($3.60/year) cost. However, it is the most portable way of storing the join tokens as Terraform does not support copying files from remote.
+
+* Use Amazon Linux 2 as the base
+
+  > It is closer to CentOS which is readily available and we can ensure we get the latest versions of Docker and other tools because it is updated on provisioning.
